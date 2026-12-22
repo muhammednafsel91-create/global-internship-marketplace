@@ -168,3 +168,50 @@ body { background: var(--paper); color: var(--ink); }
 .promotion-card p{max-width:390px;margin:0;color:#737d8c;font-size:11px;line-height:1.75}
 .promotion-foot{display:inline-block;margin-top:18px;color:#8b8f96;font-size:8px;font-weight:700;letter-spacing:.1em}
 @media(max-width:700px){.promotion-section{padding:62px 6%}.promotion-heading{align-items:flex-start;flex-direction:column;gap:15px}.promotion-grid{grid-template-columns:1fr}.promotion-card{min-height:195px;padding:20px}}
+
+
+/* Follow the visitor's device theme automatically. */
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ink: #F1F4F8;
+    --muted: #A8B2C1;
+    --paper: #0B1220;
+    --line: #263247;
+  }
+  body, .site-header { background: #0B1220; color: #F1F4F8; }
+  .site-header { background: #101A2B; }
+  .brand, .main-nav a:hover, .main-nav .active { color: #F1F4F8; }
+  .main-nav { color: #A8B2C1; }
+  .trust-strip { border-color: #263247; }
+  .trust-strip > div:first-child span, .trust-item { color: #A8B2C1; }
+  .category-card, .internship-card, .promotion-card, .student-first-points > div {
+    background: #111C2E;
+    border-color: #263247;
+    color: #F1F4F8;
+  }
+  .category-card:hover, .internship-card:hover { background: #17243A; border-color: #C6A66B; }
+  .category-card h3, .internship-main h3, .promotion-card h3 { color: #F1F4F8; }
+  .category-bottom, .company-name, .internship-details, .sample-note { color: #A8B2C1; }
+  .internship-details span:last-child { color: #E7D5B4; }
+  .skill-tag { background: #202D42; color: #C2CBD7; }
+  .search-panel { background: #111C2E; color: #F1F4F8; border: 1px solid #263247; }
+  .search-field input, .type-field select { background: transparent; color: #F1F4F8; }
+  .search-field input::placeholder { color: #8996A8; }
+  .field-label { color: #A8B2C1; }
+  .type-field { border-color: #344258; }
+  .promotion-section { background: #0E192A; border-color: #263247; }
+  .promotion-card p, .student-first-section p, .student-first-points small { color: #A8B2C1; }
+  .student-first-section { background: #0B1220; color: #F1F4F8; }
+  .student-first-points strong { color: #F1F4F8; }
+  .cta-section { background: #1A2638; }
+  .cta-section p, .cta-footnote { color: #B8C2D0; }
+  .cta-orb { color: #344258; }
+  .demo-label { background: #2B2A27; color: #E7D5B4; }
+  .empty-state { border-color: #46536A; color: #B8C2D0; }
+}
+:where(a, button, input, select):focus-visible {
+  outline: 3px solid #C6A66B;
+  outline-offset: 3px;
+}
+button:disabled { cursor: not-allowed; opacity: .62; transform: none; }
