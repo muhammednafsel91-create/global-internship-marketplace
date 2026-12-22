@@ -265,3 +265,17 @@ input, select { min-height: 42px; }
   .button-lime { background: #C6A66B; border-color: #C6A66B; color: #101D35; }
   .text-link, .footer-brand, .site-footer a { color: #F1F4F8; }
 }
+
+@media (prefers-color-scheme: dark) {
+  .portal-preview-section { background: #0E192A; }
+  .portal-preview-card { background: #111C2E; border-color: #263247; color: #F1F4F8; }
+  .portal-preview-card strong { color: #F1F4F8; }
+  .portal-preview-card > span:nth-of-type(2), .portal-preview-number { color: #A8B2C1; }
+  .category-icon, .promotion-symbol { background: #2B2A27; color: #E7D5B4; }
+  .round-arrow, .card-arrow { border-color: #46536A; color: #F1F4F8; }
+  .promotion-label { background: #2B3545; color: #E7D5B4; }
+  .promotion-heading h2, .promotion-card h3 { color: #F1F4F8; }
+  .student-first-points > div { border-color: #263247; }
+  .cta-section .eyebrow { color: #E7D5B4; }
+  .hero-bottom-line { color: #B8C2D0; }
+}
