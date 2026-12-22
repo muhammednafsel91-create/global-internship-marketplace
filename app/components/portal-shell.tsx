@@ -17,7 +17,7 @@ export default function PortalShell({ role, title, links, children }: Props) {
   return (
     <div className={styles.shell}>
       <aside className={styles.sidebar}>
-        <div className={styles.brand}>internly<span>.</span></div>
+        <a className={styles.brand} href={withBasePath("/")}>Findra<span>.</span></a>
         <div className={styles.workspace}>{role.toUpperCase()} WORKSPACE</div>
         <nav className={styles.nav} aria-label={role + " navigation"}>
           {links.map((link) => <a key={link.label} className={link.active ? styles.active : ""} href={withBasePath(link.href)}>{link.label}</a>)}
