@@ -50,6 +50,22 @@ const categories = [
   { icon: "◎", name: "Research", count: "290 opportunities" }
 ];
 
+function FindraMark({ compact = false }: { compact?: boolean }) {
+  return (
+    <svg className={compact ? "findra-mark findra-mark-compact" : "findra-mark"} viewBox="0 0 120 112" role="img" aria-label="Findra logo mark">
+      <path d="M20 31 58 9 101 25 87 34 59 24 31 39Z" fill="#101D35" />
+      <path d="M31 42 59 28 84 38 70 47 53 41 43 47 43 76 29 84Z" fill="#101D35" />
+      <path d="M45 53 82 42 91 51 61 61 61 72 82 65 92 74 48 91Z" fill="#101D35" />
+      <path d="M12 77C31 95 72 82 105 45" fill="none" stroke="#C6A66B" strokeWidth="7" strokeLinecap="round"/>
+      <path d="m101 43 7-9 2 12" fill="none" stroke="#C6A66B" strokeWidth="4" strokeLinecap="round" strokeLinejoin="round"/>
+      <path d="m96 13 2-7 2 7 7 2-7 2-2 7-2-7-7-2Z" fill="#C6A66B"/>
+      <path d="M19 30 58 9 101 25" fill="none" stroke="#101D35" strokeWidth="2" strokeLinejoin="round"/>
+      <path d="M24 30v16" stroke="#C6A66B" strokeWidth="2.5" strokeLinecap="round"/>
+      <path d="m20 46 4 7 4-7" fill="none" stroke="#C6A66B" strokeWidth="2.5" strokeLinecap="round" strokeLinejoin="round"/>
+    </svg>
+  );
+}
+
 export default function Home() {
   const [keyword, setKeyword] = useState("");
   const [workType, setWorkType] = useState("All types");
@@ -131,7 +147,7 @@ export default function Home() {
             <span className="meta-highlight">India first. Worldwide next.</span>
           </div>
         </div>
-        <div className="hero-side-note"><span>01</span> FIND YOUR DIRECTION</div>
+        <div className="hero-visual" aria-label="Illustrative preview of internship opportunities"><div className="hero-visual-orbit"></div><div className="visual-caption">YOUR NEXT CHAPTER</div><div className="visual-main-card"><span className="visual-card-kicker">OPPORTUNITY AWAITS</span><strong>Make your<br/>next move.</strong><span className="visual-card-line"></span><small>Discover · Learn · Grow</small></div><div className="visual-float visual-float-top"><span>✦</span><div><b>Skills in motion</b><small>Build real experience</small></div></div><div className="visual-float visual-float-bottom"><span>↗</span><div><b>Find your direction</b><small>Explore new possibilities</small></div></div></div>
         <div className="hero-bottom-line"><span>OPPORTUNITY DOESN’T WAIT.</span><span>MAKE YOUR MOVE ↗</span></div>
       </section>
 
@@ -216,9 +232,9 @@ export default function Home() {
       </section>
 
       <footer className="site-footer">
-        <a className="brand footer-brand" href="#"><span className="brand-mark">in</span><span>internly<span className="brand-period">.</span></span></a>
+        <a className="brand footer-brand" href="#"><FindraMark compact /><span>Findra</span></a>
         <span>Opportunity is out there. Go meet it.</span>
-        <a href="/company">Company access</a><span>© 2026 Internly · Prototype concept</span>
+        <a href="/company">Company access</a><span>© 2026 Findra · Prototype concept</span>
       </footer>
     </main>
   );
