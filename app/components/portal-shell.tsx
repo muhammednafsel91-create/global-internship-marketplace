@@ -1,0 +1,27 @@
+import type { ReactNode } from "react";
+import styles from "./portal-shell.module.css";
+
+type PortalLink = { label: string; href: string; active?: boolean };
+type Props = { role: string; title: string; links: PortalLink[]; children: ReactNode };
+
+export default function PortalShell({ role, title, links, children }: Props) {
+  return (
+    <div className={styles.shell}>
+      <aside className={styles.sidebar}>
+        <div className={styles.brand}>internly<span>.</span></div>
+        <div className={styles.workspace}>{role.toUpperCase()} WORKSPACE</div>
+        <nav className={styles.nav} aria-label={role + " navigation"}>
+          {links.map((link) => <a key={link.label} className={link.active ? styles.active : ""} href={link.href}>{link.label}</a>)}
+        </nav>
+        <div className={styles.sideNote}>Prototype workspace<br />Sample information only<br />No real accounts or applications</div>
+      </aside>
+      <div className={styles.main}>
+        <header className={styles.topbar}>
+          <span className={styles.crumb}>Workspace / {title}</span>
+          <div className={styles.user}><span className={styles.avatar}>{role === "Admin" ? "A" : role === "Company" ? "C" : "S"}</span><span>Demo {role}</span></div>
+        </header>
+        <main className={styles.content}>{children}</main>
+      </div>
+    </div>
+  );
+}
