@@ -108,7 +108,7 @@ export default function Home() {
       <section className="hero">
         <div className="hero-glow" />
         <div className="hero-content">
-          <div className="eyebrow"><span className="eyebrow-star">✳</span> THE START OF SOMETHING BIG</div>
+          <div className="eyebrow"><span className="eyebrow-star">✳</span> POTENTIAL, PUT IN MOTION</div>
           <h1>Find the work<br />that <span>moves you.</span></h1>
           <p className="hero-copy">
             Real opportunities. Meaningful experience. Your next chapter begins
@@ -192,6 +192,29 @@ export default function Home() {
           {filteredInternships.length === 0 && <div className="empty-state">No sample roles match that search. Try another keyword or work type.</div>}
         </div>
         <p className="sample-note">These are illustrative sample listings for the prototype, not live vacancies.</p>
+      </section>
+
+      <section className="promotion-section" aria-labelledby="promotion-title">
+        <div className="promotion-heading">
+          <div><div className="eyebrow dark-eyebrow">DISCOVERED WITH CARE</div><h2 id="promotion-title">A little more <span>visibility.</span></h2><p>Dedicated spaces for internship opportunities and company stories. Every promotion will be reviewed by the Findra team before it appears here.</p></div>
+          <span className="promotion-status">ADMIN REVIEW REQUIRED</span>
+        </div>
+        <div className="promotion-grid">
+          <article className="promotion-card promotion-internship">
+            <span className="promotion-label">INTERNSHIP SPOTLIGHT</span>
+            <div className="promotion-symbol">↗</div>
+            <h3>Featured opportunities</h3>
+            <p>Approved internship promotions can appear here to help students discover relevant roles.</p>
+            <span className="promotion-foot">SAMPLE PLACEMENT · NOT ACTIVE</span>
+          </article>
+          <article className="promotion-card promotion-company">
+            <span className="promotion-label">COMPANY SPOTLIGHT</span>
+            <div className="promotion-symbol">✳</div>
+            <h3>Meet the companies</h3>
+            <p>Approved company promotions can introduce teams, their work and the opportunities they offer.</p>
+            <span className="promotion-foot">SAMPLE PLACEMENT · NOT ACTIVE</span>
+          </article>
+        </div>
       </section>
 
       <section className="student-first-section" id="student-first">
