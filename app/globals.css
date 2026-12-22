@@ -149,3 +149,22 @@ body { background: var(--paper); color: var(--ink); }
 @media(max-width:1050px) { .hero-visual { right:2%; transform:scale(.82); transform-origin:center right; opacity:.9; }.hero-content { max-width:610px; }.hero h1 { font-size:clamp(46px,5.4vw,68px); } }
 @media(max-width:760px) { .hero { padding-top:62px; }.hero-content { max-width:100%; }.hero-visual { position:relative; top:auto; right:auto; margin:25px auto -5px; width:300px; height:275px; transform:none; }.visual-main-card { width:190px; min-height:195px; padding:20px; }.visual-main-card strong { font-size:28px; }.visual-float-top { top:28px; left:-4px; }.visual-float-bottom { bottom:10px; right:-3px; }.hero { min-height:0; padding-bottom:78px; }.hero-bottom-line { bottom:20px; } }
 @media(max-width:600px) { .brand { font-size:21px; }.findra-mark-compact { width:34px; height:33px; }.hero-visual { margin-top:20px; }.hero h1 { font-size:clamp(43px,12vw,55px); } }
+
+
+/* Homepage promotion placements — sample-only until Admin approval workflow is live */
+.promotion-section{padding:76px 10%;background:#f6f3ec;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.promotion-heading{display:flex;align-items:flex-end;justify-content:space-between;gap:30px;margin-bottom:28px}
+.promotion-heading h2{margin:12px 0 10px;font-family:Manrope,sans-serif;font-size:clamp(32px,4vw,46px);letter-spacing:-2px;color:var(--ink)}
+.promotion-heading h2 span{color:#A9854C}
+.promotion-heading p{max-width:560px;margin:0;color:#737d8c;font-size:12px;line-height:1.8}
+.promotion-status{flex:0 0 auto;padding:8px 11px;border:1px solid #d8c8a8;border-radius:4px;color:#80643b;font-size:8px;font-weight:800;letter-spacing:.1em}
+.promotion-grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.promotion-card{position:relative;min-height:215px;padding:24px;border:1px solid #e4dfd4;border-radius:9px;background:#fff;overflow:hidden}
+.promotion-internship{background:linear-gradient(120deg,#fff 55%,#f2eadb)}
+.promotion-company{background:linear-gradient(120deg,#fff 55%,#e9edf3)}
+.promotion-label{font-size:8px;font-weight:800;letter-spacing:.14em;color:#9a7841}
+.promotion-symbol{position:absolute;right:24px;top:18px;display:grid;place-items:center;width:42px;height:42px;border-radius:12px;background:#f3ebdd;color:#987644;font-size:22px}
+.promotion-card h3{margin:32px 0 8px;font-family:Manrope,sans-serif;font-size:20px;letter-spacing:-.6px;color:var(--ink)}
+.promotion-card p{max-width:390px;margin:0;color:#737d8c;font-size:11px;line-height:1.75}
+.promotion-foot{display:inline-block;margin-top:18px;color:#8b8f96;font-size:8px;font-weight:700;letter-spacing:.1em}
+@media(max-width:700px){.promotion-section{padding:62px 6%}.promotion-heading{align-items:flex-start;flex-direction:column;gap:15px}.promotion-grid{grid-template-columns:1fr}.promotion-card{min-height:195px;padding:20px}}
