@@ -83,3 +83,69 @@ button, input, select { font: inherit; }
 }
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
 .portal-preview-section{padding:80px 10%;background:#f0f3eb}.portal-preview-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:13px}.portal-preview-card{display:flex;flex-direction:column;gap:13px;min-height:190px;padding:22px;background:#fff;border:1px solid var(--line);border-radius:9px;transition:transform .2s,border .2s}.portal-preview-card:hover{transform:translateY(-3px);border-color:#b4ca78}.portal-preview-number{font-size:8px;letter-spacing:.15em;color:#819d3e;font-weight:700}.portal-preview-card strong{font-family:Manrope;font-size:19px;letter-spacing:-.6px}.portal-preview-card>span:nth-of-type(2){font-size:10px;line-height:1.7;color:#7c867d;flex:1}.portal-preview-card b{font-size:10px;color:#6d8a2b}@media(max-width:600px){.portal-preview-section{padding:65px 6%}.portal-preview-grid{grid-template-columns:1fr}.portal-preview-card{min-height:155px}}
+
+
+/* Findra provisional brand system — navy, champagne gold and warm white */
+:root {
+  --ink: #101D35;
+  --muted: #667085;
+  --paper: #FBFAF7;
+  --lime: #C6A66B;
+  --line: #E8E5DE;
+  --navy: #101D35;
+  --navy-deep: #0A1428;
+  --gold: #C6A66B;
+  --gold-soft: #F3EBDD;
+}
+body { background: var(--paper); color: var(--ink); }
+.announcement { background: var(--navy-deep); color: #F7F4ED; }
+.announcement-dot { background: var(--gold); box-shadow: 0 0 10px #C6A66B66; }
+.announcement-arrow, .eyebrow-star { color: var(--gold); }
+.site-header { background: #fff; }
+.brand { gap: 10px; color: var(--navy); font-size: 24px; letter-spacing: -.9px; }
+.findra-mark { width: 58px; height: 54px; display: block; flex: 0 0 auto; }
+.findra-mark-compact { width: 39px; height: 37px; }
+.brand-period { color: var(--gold); }
+.button-dark { background: var(--navy); color: #fff; }
+.button-lime { background: var(--gold); color: var(--navy-deep); }
+.hero { background: linear-gradient(112deg, #0A1428 0%, #101D35 62%, #1A2C49 100%); }
+.hero:after { border-color: rgba(198,166,107,.17); box-shadow: 0 0 0 55px rgba(198,166,107,.035), 0 0 0 110px rgba(198,166,107,.025); }
+.hero-glow { background: radial-gradient(circle, rgba(198,166,107,.18), transparent 68%); }
+.eyebrow { color: #D7C29A; }
+.hero h1 span, .how-section h2 span, .cta-section h2 span { color: var(--gold); }
+.search-button { background: var(--gold); }
+.avatar-stack span { border-color: var(--navy); }
+.avatar-stack span:nth-child(4) { background: var(--gold); }
+.meta-highlight, .hero-bottom-line span:last-child { color: #E5D2AC; }
+.trust-icon { color: var(--gold); }
+.dark-eyebrow { color: #9A7841; }
+.section h2 span { color: #A9854C; }
+.category-card:hover { border-color: #C6A66B; }
+.category-icon { background: #F3EBDD; color: #87683A; }
+.demo-label { background: #F3EBDD; color: #80643B; }
+.internship-card:hover { border-color: #C6A66B; }
+.how-section, .site-footer { background: var(--navy-deep); }
+.how-step { border-color: #26334A; }
+.how-step > span { color: var(--gold); }
+.cta-section { background: #F3EBDD; }
+.cta-section .eyebrow { color: #80643B; }
+.cta-section h2 span { color: #9A7841; }
+.cta-orb { color: #E7D8BD; }
+.footer-brand { color: #fff; }
+.footer-brand .findra-mark { width: 34px; height: 32px; }
+.hero-visual { position:absolute; z-index:1; width:390px; height:390px; right:7%; top:90px; display:flex; align-items:center; justify-content:center; }
+.hero-visual-orbit { position:absolute; inset:15px; border:1px solid rgba(198,166,107,.28); border-radius:50%; box-shadow:0 0 0 28px rgba(198,166,107,.035),0 0 0 58px rgba(198,166,107,.025); }
+.visual-main-card { position:relative; z-index:1; width:245px; min-height:255px; padding:27px; border:1px solid rgba(255,255,255,.18); border-radius:18px; background:linear-gradient(145deg,rgba(255,255,255,.16),rgba(255,255,255,.06)); box-shadow:0 25px 65px #050b1880; backdrop-filter:blur(10px); transform:rotate(-5deg); display:flex; flex-direction:column; justify-content:center; }
+.visual-card-kicker { color:#E4D1A9; font-size:8px; font-weight:700; letter-spacing:.18em; }
+.visual-main-card strong { margin-top:18px; color:#fff; font-family:Manrope,sans-serif; font-size:35px; line-height:1.02; letter-spacing:-1.7px; }
+.visual-card-line { width:54px; height:3px; margin-top:22px; background:var(--gold); border-radius:3px; }
+.visual-main-card small { margin-top:13px; color:#C6D0DF; font-size:9px; letter-spacing:.05em; }
+.visual-caption { position:absolute; top:5px; right:25px; color:#D8C39C; font-size:8px; letter-spacing:.2em; }
+.visual-float { position:absolute; z-index:2; display:flex; align-items:center; gap:10px; padding:12px 15px; border:1px solid rgba(255,255,255,.16); border-radius:10px; background:#fff; color:var(--navy); box-shadow:0 14px 35px #050b1840; }
+.visual-float > span { display:grid; place-items:center; width:30px; height:30px; border-radius:8px; background:#F3EBDD; color:#9A7841; font-size:17px; }
+.visual-float div { display:flex; flex-direction:column; gap:3px; }
+.visual-float b { font-size:9px; }.visual-float small { color:#7C8797; font-size:8px; }
+.visual-float-top { top:73px; left:-12px; }.visual-float-bottom { bottom:48px; right:-3px; }
+@media(max-width:1050px) { .hero-visual { right:2%; transform:scale(.82); transform-origin:center right; opacity:.9; }.hero-content { max-width:610px; }.hero h1 { font-size:clamp(46px,5.4vw,68px); } }
+@media(max-width:760px) { .hero { padding-top:62px; }.hero-content { max-width:100%; }.hero-visual { position:relative; top:auto; right:auto; margin:25px auto -5px; width:300px; height:275px; transform:none; }.visual-main-card { width:190px; min-height:195px; padding:20px; }.visual-main-card strong { font-size:28px; }.visual-float-top { top:28px; left:-4px; }.visual-float-bottom { bottom:10px; right:-3px; }.hero { min-height:0; padding-bottom:78px; }.hero-bottom-line { bottom:20px; } }
+@media(max-width:600px) { .brand { font-size:21px; }.findra-mark-compact { width:34px; height:33px; }.hero-visual { margin-top:20px; }.hero h1 { font-size:clamp(43px,12vw,55px); } }
