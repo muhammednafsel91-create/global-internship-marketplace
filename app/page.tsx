@@ -87,8 +87,8 @@ export default function Home() {
           <a href="#how-it-works">How it works</a>
         </nav>
         <div className="header-actions">
-          <a className="login-link" href="/student">Student portal</a>
-          <a className="button button-dark button-small" href="/company">Company portal <span>↗</span></a>
+          <a className="login-link" href="/student">Student login</a>
+          <a className="button button-dark button-small" href="/company">For companies <span>↗</span></a>
         </div>
       </header>
 
@@ -181,12 +181,17 @@ export default function Home() {
         <p className="sample-note">These are illustrative sample listings for the prototype, not live vacancies.</p>
       </section>
 
-      <section className="portal-preview-section" id="portals">
-        <div className="section-heading"><div><div className="eyebrow dark-eyebrow">BUILT FOR EVERY SIDE</div><h2>One platform.<br /><span>Three workspaces.</span></h2></div><span className="demo-label">INTERACTIVE UI PREVIEWS</span></div>
-        <div className="portal-preview-grid">
-          <a className="portal-preview-card" href="/student"><span className="portal-preview-number">01 / STUDENT</span><strong>Student portal</strong><span>Profile, applications, interviews and saved opportunities.</span><b>Open preview ↗</b></a>
-          <a className="portal-preview-card" href="/company"><span className="portal-preview-number">02 / COMPANY</span><strong>Company portal</strong><span>Internship listings, applicants, interviews and hiring workflow.</span><b>Open preview ↗</b></a>
-          <a className="portal-preview-card" href="/admin"><span className="portal-preview-number">03 / ADMIN</span><strong>Admin command centre</strong><span>Platform overview, approvals, operations and security planning.</span><b>Open preview ↗</b></a>
+      <section className="student-first-section" id="student-first">
+        <div className="student-first-copy">
+          <div className="eyebrow dark-eyebrow">MADE FOR STUDENTS</div>
+          <h2>Your internship journey<br /><span>starts here.</span></h2>
+          <p>Discover opportunities, build your profile, apply to internships and follow every update from one student workspace.</p>
+          <a className="button button-dark" href="/student">Explore the student workspace <span>↗</span></a>
+        </div>
+        <div className="student-first-points">
+          <div><span>01</span><strong>Discover opportunities</strong><small>Search roles by skills, field and work type.</small></div>
+          <div><span>02</span><strong>Apply with your profile</strong><small>Keep your education and experience organised.</small></div>
+          <div><span>03</span><strong>Track your progress</strong><small>Follow application statuses and interview invitations.</small></div>
         </div>
       </section>
 
@@ -207,13 +212,13 @@ export default function Home() {
         <h2>Make room for<br /><span>what’s next.</span></h2>
         <p>Start exploring. Your next opportunity could be closer than you think.</p>
         <a className="button button-lime" href="#opportunities">Explore internships <span>↗</span></a>
-        <span className="cta-footnote">Student, Company and Admin portal screens are now available as demo previews.</span>
+        <span className="cta-footnote">Explore opportunities first. Create a student account when you are ready to apply.</span>
       </section>
 
       <footer className="site-footer">
         <a className="brand footer-brand" href="#"><span className="brand-mark">in</span><span>internly<span className="brand-period">.</span></span></a>
         <span>Opportunity is out there. Go meet it.</span>
-        <span>© 2026 Internly · Prototype concept</span>
+        <a href="/company">Company access</a><span>© 2026 Internly · Prototype concept</span>
       </footer>
     </main>
   );
