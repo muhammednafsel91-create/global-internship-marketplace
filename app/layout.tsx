@@ -2,10 +2,10 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Internly — Discover Your Next Opportunity",
+  title: "Findra — Potential, Put in Motion",
   description:
-    "Explore internships, build experience, and take the next step in your career.",
-  applicationName: "Global Internship Marketplace"
+    "Discover internships, build experience, and put your potential in motion.",
+  applicationName: "Findra"
 };
 
 export default function RootLayout({
