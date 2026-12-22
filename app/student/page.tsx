@@ -2,7 +2,7 @@ import Link from "next/link";
 import PortalShell from "../components/portal-shell";
 import styles from "../components/portal-shell.module.css";
 
-const links=[{label:"Overview",href:"/student",active:true},{label:"Find internships",href:"/#opportunities"},{label:"My applications",href:"#applications"},{label:"Saved internships",href:"#saved"},{label:"My profile",href:"#profile"},{label:"Notifications",href:"#notifications"},{label:"Help & support",href:"#support"}];
+const links=[{label:"Overview",href:"/student",active:true},{label:"Find internships",href:"/#opportunities"},{label:"My applications",href:"#applications"},{label:"Saved internships",href:"#saved",disabled:true},{label:"My profile",href:"#profile"},{label:"Notifications",href:"#notifications"},{label:"Help & support",href:"#support",disabled:true}];
 const applications=[{role:"Frontend Developer Intern",company:"Northstar Labs",status:"Pending",tone:""},{role:"UI/UX Design Intern",company:"Pixel & Form",status:"Interview invited",tone:"blue"},{role:"Business Development Intern",company:"Greenfield Impact",status:"Selected",tone:""}];
 export default function StudentPortal(){return <PortalShell role="Student" title="Overview" links={links}>
   <div className={styles.heading}><div><div className={styles.eyebrow}>YOUR CAREER SPACE</div><h1 className={styles.title}>Welcome back, Alex.</h1><p className={styles.subtitle}>Keep your profile moving and stay on top of your applications.</p></div><Link className={styles.button+" "+styles.buttonLime} href="/#opportunities">Explore internships ↗</Link></div>
