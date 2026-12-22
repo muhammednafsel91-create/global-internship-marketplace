@@ -87,8 +87,8 @@ export default function Home() {
           <a href="#how-it-works">How it works</a>
         </nav>
         <div className="header-actions">
-          <a className="login-link" href="#student-portal">Log in</a>
-          <a className="button button-dark button-small" href="#student-portal">Sign up <span>↗</span></a>
+          <a className="login-link" href="/student">Student portal</a>
+          <a className="button button-dark button-small" href="/company">Company portal <span>↗</span></a>
         </div>
       </header>
 
@@ -181,6 +181,15 @@ export default function Home() {
         <p className="sample-note">These are illustrative sample listings for the prototype, not live vacancies.</p>
       </section>
 
+      <section className="portal-preview-section" id="portals">
+        <div className="section-heading"><div><div className="eyebrow dark-eyebrow">BUILT FOR EVERY SIDE</div><h2>One platform.<br /><span>Three workspaces.</span></h2></div><span className="demo-label">INTERACTIVE UI PREVIEWS</span></div>
+        <div className="portal-preview-grid">
+          <a className="portal-preview-card" href="/student"><span className="portal-preview-number">01 / STUDENT</span><strong>Student portal</strong><span>Profile, applications, interviews and saved opportunities.</span><b>Open preview ↗</b></a>
+          <a className="portal-preview-card" href="/company"><span className="portal-preview-number">02 / COMPANY</span><strong>Company portal</strong><span>Internship listings, applicants, interviews and hiring workflow.</span><b>Open preview ↗</b></a>
+          <a className="portal-preview-card" href="/admin"><span className="portal-preview-number">03 / ADMIN</span><strong>Admin command centre</strong><span>Platform overview, approvals, operations and security planning.</span><b>Open preview ↗</b></a>
+        </div>
+      </section>
+
       <section className="how-section" id="how-it-works">
         <div className="how-inner">
           <div><div className="eyebrow">LESS SCROLLING. MORE STARTING.</div><h2>Your next step,<br /><span>made simpler.</span></h2></div>
@@ -198,7 +207,7 @@ export default function Home() {
         <h2>Make room for<br /><span>what’s next.</span></h2>
         <p>Start exploring. Your next opportunity could be closer than you think.</p>
         <a className="button button-lime" href="#opportunities">Explore internships <span>↗</span></a>
-        <span className="cta-footnote">Student and company portals will be added in the next prototype phase.</span>
+        <span className="cta-footnote">Student, Company and Admin portal screens are now available as demo previews.</span>
       </section>
 
       <footer className="site-footer">
