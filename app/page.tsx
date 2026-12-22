@@ -102,8 +102,8 @@ export default function Home() {
           <a href="#how-it-works">How it works</a>
         </nav>
         <div className="header-actions">
-          <a className="login-link" href="/global-internship-marketplace/student/">Student login</a>
-          <a className="button button-dark button-small" href="/global-internship-marketplace/company/">For companies <span>↗</span></a>
+          <a className="button button-outline button-small login-link" href="/global-internship-marketplace/student/"><span aria-hidden="true">↪</span> Student login</a>
+          <a className="button button-dark button-small" href="/global-internship-marketplace/company/">For companies <span aria-hidden="true">↗</span></a>
         </div>
       </header>
 
@@ -136,7 +136,7 @@ export default function Home() {
                 <option>On-site</option>
               </select>
             </label>
-            <a className="button button-lime search-button" href="#featured">Explore roles <span>↗</span></a>
+            <a className="button button-lime search-button" href="#featured"><span aria-hidden="true">⌕</span> Explore roles <span aria-hidden="true">↗</span></a>
           </div>
 
           <div className="hero-meta">
@@ -249,7 +249,7 @@ export default function Home() {
         <div className="eyebrow">YOUR FUTURE IS A WORK IN PROGRESS</div>
         <h2>Make room for<br /><span>what’s next.</span></h2>
         <p>Start exploring. Your next opportunity could be closer than you think.</p>
-        <a className="button button-lime" href="#opportunities">Explore internships <span>↗</span></a>
+        <a className="button button-lime" href="#opportunities"><span aria-hidden="true">⌕</span> Explore internships <span aria-hidden="true">↗</span></a>
         <span className="cta-footnote">Explore opportunities first. Create a student account when you are ready to apply.</span>
       </section>
 
