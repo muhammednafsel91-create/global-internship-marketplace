@@ -93,10 +93,7 @@ export default function Home() {
       </div>
 
       <header className="site-header">
-        <a className="brand" href="#" aria-label="Internly home">
-          <span className="brand-mark">in</span>
-          <span>internly<span className="brand-period">.</span></span>
-        </a>
+        <a className="brand" href="#" aria-label="Findra home"><FindraMark compact /><span>Findra</span></a>
         <nav className="main-nav" aria-label="Main navigation">
           <a className="active" href="#opportunities">Find internships</a>
           <a href="#categories">Explore fields</a>
