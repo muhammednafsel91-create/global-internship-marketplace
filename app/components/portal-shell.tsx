@@ -4,6 +4,15 @@ import styles from "./portal-shell.module.css";
 type PortalLink = { label: string; href: string; active?: boolean };
 type Props = { role: string; title: string; links: PortalLink[]; children: ReactNode };
 
+const BASE_PATH = "/global-internship-marketplace";
+
+function withBasePath(href: string) {
+  if (href.startsWith("/") && !href.startsWith("//")) {
+    return `${BASE_PATH}${href}`;
+  }
+  return href;
+}
+
 export default function PortalShell({ role, title, links, children }: Props) {
   return (
     <div className={styles.shell}>
@@ -11,7 +20,7 @@ export default function PortalShell({ role, title, links, children }: Props) {
         <div className={styles.brand}>internly<span>.</span></div>
         <div className={styles.workspace}>{role.toUpperCase()} WORKSPACE</div>
         <nav className={styles.nav} aria-label={role + " navigation"}>
-          {links.map((link) => <a key={link.label} className={link.active ? styles.active : ""} href={link.href}>{link.label}</a>)}
+          {links.map((link) => <a key={link.label} className={link.active ? styles.active : ""} href={withBasePath(link.href)}>{link.label}</a>)}
         </nav>
         <div className={styles.sideNote}>Prototype workspace<br />Sample information only<br />No real accounts or applications</div>
       </aside>
