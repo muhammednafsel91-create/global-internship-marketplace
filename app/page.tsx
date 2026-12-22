@@ -100,8 +100,8 @@ export default function Home() {
           <a href="#how-it-works">How it works</a>
         </nav>
         <div className="header-actions">
-          <a className="login-link" href="/student">Student login</a>
-          <a className="button button-dark button-small" href="/company">For companies <span>↗</span></a>
+          <a className="login-link" href="/global-internship-marketplace/student/">Student login</a>
+          <a className="button button-dark button-small" href="/global-internship-marketplace/company/">For companies <span>↗</span></a>
         </div>
       </header>
 
