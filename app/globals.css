@@ -215,3 +215,53 @@ body { background: var(--paper); color: var(--ink); }
   outline-offset: 3px;
 }
 button:disabled { cursor: not-allowed; opacity: .62; transform: none; }
+
+
+/* Clear, consistent controls across desktop, tablet and mobile. */
+:root { color-scheme: light; }
+.button, button.button, a.button {
+  min-height: 44px;
+  border: 1px solid transparent;
+  border-radius: 8px;
+  padding: 12px 18px;
+  font-size: 13px;
+  font-weight: 700;
+  line-height: 1.2;
+  cursor: pointer;
+  text-decoration: none;
+  box-shadow: 0 2px 5px rgba(16,29,53,.10);
+  transition: background-color .18s ease, border-color .18s ease, color .18s ease, box-shadow .18s ease, transform .18s ease;
+}
+.button:hover, button.button:hover, a.button:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 5px 14px rgba(16,29,53,.16);
+}
+.button:active, button.button:active, a.button:active { transform: translateY(0); box-shadow: 0 1px 3px rgba(16,29,53,.12); }
+.button-dark { background: var(--navy); border-color: var(--navy); color: #fff; }
+.button-lime { background: var(--gold); border-color: var(--gold); color: var(--navy-deep); }
+.button-outline { background: transparent; border-color: #AAB3C0; color: var(--navy); }
+.login-link { display: inline-flex; align-items: center; gap: 8px; }
+.button span[aria-hidden="true"] { font-size: 15px; line-height: 1; }
+.search-button { min-width: 142px; }
+input, select { min-height: 42px; }
+@media (min-width: 1200px) {
+  .site-header { padding-left: clamp(5%, 7.2vw, 9%); padding-right: clamp(5%, 7.2vw, 9%); }
+  .hero { padding-left: clamp(7%, 10vw, 12%); padding-right: clamp(7%, 10vw, 12%); }
+  .section, .how-section { padding-left: clamp(7%, 10vw, 12%); padding-right: clamp(7%, 10vw, 12%); }
+}
+@media (max-width: 900px) {
+  .header-actions { gap: 9px; }
+  .button-small { padding: 10px 13px; }
+}
+@media (max-width: 600px) {
+  .header-actions { gap: 7px; }
+  .login-link { font-size: 10px; }
+  .button, button.button, a.button { min-height: 42px; padding: 10px 12px; font-size: 11px; }
+}
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; }
+  .button-outline { color: #F1F4F8; border-color: #64748B; background: #17243A; }
+  .button-dark { background: #253650; border-color: #53647B; color: #fff; }
+  .button-lime { background: #C6A66B; border-color: #C6A66B; color: #101D35; }
+  .text-link, .footer-brand, .site-footer a { color: #F1F4F8; }
+}
