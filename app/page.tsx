@@ -2,6 +2,8 @@
 
 import { useMemo, useState } from "react";
 
+const BASE_PATH = "/global-internship-marketplace";
+
 const internships = [
   {
     company: "Northstar Labs",
@@ -93,7 +95,7 @@ export default function Home() {
       </div>
 
       <header className="site-header">
-        <a className="brand" href="#" aria-label="Findra home"><FindraMark compact /><span>Findra</span></a>
+        <a className="brand" href={`${BASE_PATH}/`} aria-label="Findra home"><FindraMark compact /><span>Findra</span></a>
         <nav className="main-nav" aria-label="Main navigation">
           <a className="active" href="#opportunities">Find internships</a>
           <a href="#categories">Explore fields</a>
@@ -222,7 +224,7 @@ export default function Home() {
           <div className="eyebrow dark-eyebrow">MADE FOR STUDENTS</div>
           <h2>Your internship journey<br /><span>starts here.</span></h2>
           <p>Discover opportunities, build your profile, apply to internships and follow every update from one student workspace.</p>
-          <a className="button button-dark" href="/student">Explore the student workspace <span>↗</span></a>
+          <a className="button button-dark" href={`${BASE_PATH}/student/`}>Explore the student workspace <span>↗</span></a>
         </div>
         <div className="student-first-points">
           <div><span>01</span><strong>Discover opportunities</strong><small>Search roles by skills, field and work type.</small></div>
@@ -254,7 +256,7 @@ export default function Home() {
       <footer className="site-footer">
         <a className="brand footer-brand" href="#"><FindraMark compact /><span>Findra</span></a>
         <span>Opportunity is out there. Go meet it.</span>
-        <a href="/company">Company access</a><span>© 2026 Findra · Prototype concept</span>
+        <a href={`${BASE_PATH}/company/`}>Company access</a><span>© 2026 Findra · Prototype concept</span>
       </footer>
     </main>
   );
