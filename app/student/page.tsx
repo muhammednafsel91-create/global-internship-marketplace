@@ -12,77 +12,64 @@ const links = [
   { label: "Help & support", href: "#support", disabled: true }
 ];
 
-const applications = [
-  { role: "Frontend Developer Intern", company: "Northstar Labs", date: "12 Dec 2026", status: "Under review", tone: "blue" },
-  { role: "UI/UX Design Intern", company: "Pixel & Form", date: "10 Dec 2026", status: "Interview invited", tone: "blue" },
-  { role: "Business Development Intern", company: "Greenfield Impact", date: "08 Dec 2026", status: "Selected", tone: "" }
-];
-
 export default function StudentPortal() {
   return (
     <PortalShell role="Student" title="Overview" links={links}>
       <div className={styles.heading}>
         <div>
           <div className={styles.eyebrow}>STUDENT WORKSPACE</div>
-          <h1 className={styles.title}>Welcome back, Alex.</h1>
-          <p className={styles.subtitle}>Your opportunities, applications and next steps — all in one place.</p>
+          <h1 className={styles.title}>Your next opportunity starts here.</h1>
+          <p className={styles.subtitle}>Discover internships, manage your applications and keep your career journey organised.</p>
         </div>
         <Link className={styles.button + " " + styles.buttonLime} href="/#opportunities">Explore internships <span aria-hidden="true">↗</span></Link>
       </div>
 
       <div className={styles.notice}>
-        Preview workspace only. The profile, application history and figures shown here are fictional sample data. Sign-in, applications, uploads and messaging are not connected yet.
+        Your personal workspace. Once you create an account and complete your profile, your saved opportunities, applications and updates will appear here.
       </div>
 
       <section className={styles.grid4} aria-label="Student activity summary">
-        <div className={styles.card}><div className={styles.statLabel}>Applications sent</div><div className={styles.statValue}>08</div><div className={styles.statHint}>Sample activity</div></div>
-        <div className={styles.card}><div className={styles.statLabel}>Under review</div><div className={styles.statValue}>04</div><div className={styles.statHint}>Awaiting a response</div></div>
-        <div className={styles.card}><div className={styles.statLabel}>Interview invitations</div><div className={styles.statValue}>02</div><div className={styles.statHint}>Next stage</div></div>
-        <div className={styles.card}><div className={styles.statLabel}>Saved opportunities</div><div className={styles.statValue}>06</div><div className={styles.statHint}>For later review</div></div>
+        <div className={styles.card}><div className={styles.statLabel}>Applications sent</div><div className={styles.statValue}>—</div><div className={styles.statHint}>No application activity yet</div></div>
+        <div className={styles.card}><div className={styles.statLabel}>Under review</div><div className={styles.statValue}>—</div><div className={styles.statHint}>Updates will appear here</div></div>
+        <div className={styles.card}><div className={styles.statLabel}>Interview invitations</div><div className={styles.statValue}>—</div><div className={styles.statHint}>Your invitations will appear here</div></div>
+        <div className={styles.card}><div className={styles.statLabel}>Saved opportunities</div><div className={styles.statValue}>—</div><div className={styles.statHint}>Save roles to review later</div></div>
       </section>
 
       <div className={styles.grid2}>
         <section className={styles.card} id="applications">
-          <div className={styles.sectionHeadingRow}>
-            <div><div className={styles.eyebrow}>YOUR ACTIVITY</div><h2 className={styles.cardTitle}>Recent applications</h2></div>
-            <span className={styles.pill}>3 sample records</span>
+          <div className={styles.eyebrow}>YOUR ACTIVITY</div>
+          <h2 className={styles.cardTitle}>Applications</h2>
+          <div className={styles.listRow}>
+            <div className={styles.rowMain}>
+              <div className={styles.rowTitle}>No applications yet</div>
+              <div className={styles.rowMeta}>When you apply for an internship, its progress and status will be shown here.</div>
+            </div>
+            <span className={styles.pill}>Empty</span>
           </div>
-          <div className={styles.applicationList}>
-            {applications.map((item) => (
-              <article className={styles.applicationItem} key={item.role}>
-                <div className={styles.applicationMark}>{item.company.charAt(0)}</div>
-                <div className={styles.rowMain}>
-                  <div className={styles.rowTitle}>{item.role}</div>
-                  <div className={styles.rowMeta}>{item.company} · Applied {item.date}</div>
-                </div>
-                <span className={item.tone ? styles.pillBlue : styles.pill}>{item.status}</span>
-              </article>
-            ))}
-          </div>
-          <p className={styles.muted}>Application updates will appear here once the secure application system is connected.</p>
+          <p className={styles.muted}>Application tracking will be connected to your account and the live application service.</p>
         </section>
 
         <section className={styles.card} id="profile">
-          <div className={styles.eyebrow}>PROFILE STRENGTH</div>
-          <h2 className={styles.cardTitle}>Make your profile count</h2>
-          <div className={styles.profileScore}><strong>72%</strong><span>Sample completion</span></div>
-          <div className={styles.progress} role="progressbar" aria-label="Sample profile completion" aria-valuenow={72} aria-valuemin={0} aria-valuemax={100}><span style={{ width: "72%" }} /></div>
+          <div className={styles.eyebrow}>YOUR PROFILE</div>
+          <h2 className={styles.cardTitle}>Build your student profile</h2>
+          <p className={styles.subtitle}>A complete profile helps employers understand your education, skills and interests.</p>
           <div className={styles.profileChecklist}>
-            <div><span className={styles.checkDone}>✓</span><span>Basic information</span><b>Added</b></div>
-            <div><span className={styles.checkDone}>✓</span><span>Education details</span><b>Added</b></div>
-            <div><span className={styles.checkPending}>＋</span><span>Skills and interests</span><b>To add</b></div>
-            <div><span className={styles.checkPending}>＋</span><span>Resume</span><b>To add</b></div>
+            <div><span className={styles.checkPending}>＋</span><span>Personal information</span><b>To complete</b></div>
+            <div><span className={styles.checkPending}>＋</span><span>Education details</span><b>To complete</b></div>
+            <div><span className={styles.checkPending}>＋</span><span>Skills and interests</span><b>To complete</b></div>
+            <div><span className={styles.checkPending}>＋</span><span>Resume</span><b>Optional</b></div>
           </div>
+          <p className={styles.muted}>Profile editing and secure document uploads will be enabled with account and storage services.</p>
         </section>
       </div>
 
       <section className={styles.card + " " + styles.nextStepsCard} id="notifications">
-        <div className={styles.eyebrow}>KEEP MOVING FORWARD</div>
+        <div className={styles.eyebrow}>GETTING STARTED</div>
         <h2 className={styles.cardTitle}>Your next steps</h2>
         <div className={styles.quickGrid}>
-          <div className={styles.quick}><span className={styles.stepNumber}>01</span><strong>Complete your profile</strong><span>Add your skills, interests and education details.</span></div>
-          <div className={styles.quick}><span className={styles.stepNumber}>02</span><strong>Prepare for interviews</strong><span>Keep your introduction and project examples ready.</span></div>
-          <div className={styles.quick}><span className={styles.stepNumber}>03</span><strong>Discover new roles</strong><span>Explore internships that match your interests.</span></div>
+          <div className={styles.quick}><span className={styles.stepNumber}>01</span><strong>Explore opportunities</strong><span>Browse internships by role, skills and work type.</span></div>
+          <div className={styles.quick}><span className={styles.stepNumber}>02</span><strong>Prepare your profile</strong><span>Organise your education, skills and experience.</span></div>
+          <div className={styles.quick}><span className={styles.stepNumber}>03</span><strong>Track your applications</strong><span>Follow application and interview updates in one place.</span></div>
         </div>
       </section>
     </PortalShell>
