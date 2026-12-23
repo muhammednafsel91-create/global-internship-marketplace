@@ -20,14 +20,14 @@ export default function PortalShell({ role, title, links, children }: Props) {
         <a className={styles.brand} href={withBasePath("/")}>Findra<span>.</span></a>
         <div className={styles.workspace}>{role.toUpperCase()} WORKSPACE</div>
         <nav className={styles.nav} aria-label={role + " navigation"}>
-          {links.map((link) => link.disabled ? <span key={link.label} className={styles.navDisabled} aria-disabled="true" title="This section will be available in a later development phase">{link.label}<small>Coming soon</small></span> : <a key={link.label} className={link.active ? styles.active : ""} href={withBasePath(link.href)}>{link.label}</a>)}
+          {links.map((link) => link.disabled ? <span key={link.label} className={styles.navDisabled} aria-disabled="true" title="This section is not available yet">{link.label}<small>Coming soon</small></span> : <a key={link.label} className={link.active ? styles.active : ""} href={withBasePath(link.href)}>{link.label}</a>)}
         </nav>
-        <div className={styles.sideNote}>Prototype workspace<br />Sample information only<br />No real accounts or applications</div>
+        <div className={styles.sideNote}>Findra workspace<br />Your account activity<br />Opportunities and updates</div>
       </aside>
       <div className={styles.main}>
         <header className={styles.topbar}>
           <span className={styles.crumb}>Workspace / {title}</span>
-          <div className={styles.user}><span className={styles.avatar}>{role === "Admin" ? "A" : role === "Company" ? "C" : "S"}</span><span>Demo {role}</span></div>
+          <div className={styles.user}><span className={styles.avatar}>{role === "Admin" ? "A" : role === "Company" ? "C" : "S"}</span><span>{role} workspace</span></div>
         </header>
         <main className={styles.content}>{children}</main>
       </div>
