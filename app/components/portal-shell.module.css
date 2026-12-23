@@ -113,3 +113,59 @@
   .buttonLime { background: #C6A66B; border-color: #C6A66B; color: #101D35; }
   .button:disabled { background: #303B4D; border-color: #46546A; color: #C0C9D5; }
 }
+
+
+/* Findra portal refinement — clearer hierarchy and system colour preference. */
+:root { color-scheme: light; }
+.sectionHeadingRow { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
+.sectionHeadingRow .cardTitle { margin:7px 0 0; }
+.applicationList { display:grid; }
+.applicationItem { display:flex; align-items:center; gap:12px; padding:14px 0; border-top:1px solid #edf0ea; }
+.applicationItem:first-child { border-top:0; }
+.applicationMark { width:36px; height:36px; flex:0 0 36px; display:grid; place-items:center; border-radius:10px; background:#f0f2e9; color:#536b31; font-weight:800; font-size:13px; }
+.profileScore { display:flex; align-items:baseline; gap:10px; margin-top:12px; }
+.profileScore strong { font-size:32px; letter-spacing:-1.4px; }
+.profileScore span { color:#899289; font-size:10px; }
+.profileChecklist { display:grid; gap:11px; margin-top:18px; }
+.profileChecklist > div { display:grid; grid-template-columns:20px 1fr auto; gap:8px; align-items:center; font-size:10px; }
+.profileChecklist b { color:#899289; font-size:9px; font-weight:600; }
+.checkDone,.checkPending { width:18px; height:18px; display:grid; place-items:center; border-radius:50%; font-size:10px; }
+.checkDone { background:#edf3e3; color:#657e2c; }
+.checkPending { background:#f2f0e9; color:#8a7a56; }
+.nextStepsCard,.adminModules { margin-top:16px; }
+.nextStepsCard > .cardTitle,.adminModules > .cardTitle { margin:7px 0 16px; }
+.stepNumber { display:block; margin-bottom:10px; color:#829c42; font-size:9px; font-weight:800; letter-spacing:.12em; }
+.healthList { display:grid; }
+.healthList > div { display:grid; grid-template-columns:9px 1fr auto; gap:10px; align-items:center; padding:12px 0; border-top:1px solid #edf0ea; }
+.healthList > div:first-child { border-top:0; }
+.healthList strong,.healthList small { display:block; }
+.healthList strong { font-size:10px; }
+.healthList small { margin-top:4px; color:#899289; font-size:9px; }
+.healthList b { color:#899289; font-size:9px; font-weight:600; }
+.healthDotPending { width:8px; height:8px; border-radius:50%; background:#c5a66c; }
+.moduleGrid { display:grid; grid-template-columns:repeat(4,minmax(0,1fr)); gap:10px; }
+.moduleCard { min-width:0; padding:14px; border:1px solid #e8ece4; border-radius:9px; }
+.moduleCard > span { display:block; margin-bottom:14px; color:#829c42; font-size:9px; font-weight:800; }
+.moduleCard strong { display:block; font-size:11px; }
+.moduleCard p { min-height:48px; margin:7px 0 12px; color:#899289; font-size:9px; line-height:1.6; }
+.moduleCard small { color:#8a7a56; font-size:8px; font-weight:700; text-transform:uppercase; letter-spacing:.06em; }
+@media(max-width:1100px) { .moduleGrid { grid-template-columns:repeat(2,minmax(0,1fr)); } }
+@media(max-width:620px) {
+  .sectionHeadingRow { align-items:flex-start; flex-direction:column; }
+  .applicationItem { flex-wrap:wrap; }
+  .applicationItem .pill,.applicationItem .pillBlue { margin-left:48px; }
+  .moduleGrid { grid-template-columns:1fr; }
+  .moduleCard p { min-height:0; }
+}
+@media(prefers-color-scheme:dark) {
+  :root { color-scheme:dark; }
+  .applicationItem,.healthList > div { border-color:#263247; }
+  .applicationMark { background:#2b3545; color:#e7d5b4; }
+  .profileScore span,.profileChecklist b,.healthList small,.healthList b,.moduleCard p { color:#a8b2c1; }
+  .checkDone { background:#283344; color:#d7e4b4; }
+  .checkPending { background:#3a3020; color:#e7c98f; }
+  .moduleCard { background:#111c2e; border-color:#263247; }
+  .moduleCard strong { color:#f1f4f8; }
+  .moduleCard small { color:#e7c98f; }
+  .healthDotPending { background:#c6a66b; }
+}

@@ -279,3 +279,15 @@ input, select { min-height: 42px; }
   .cta-section .eyebrow { color: #E7D5B4; }
   .hero-bottom-line { color: #B8C2D0; }
 }
+
+
+/* Make browser controls and page surfaces follow the device appearance setting. */
+:root { color-scheme: light; }
+@media (prefers-color-scheme: dark) {
+  :root { color-scheme: dark; }
+  body { color-scheme: dark; }
+}
+@media (prefers-color-scheme: light) {
+  :root { color-scheme: light; }
+  body { color-scheme: light; }
+}
