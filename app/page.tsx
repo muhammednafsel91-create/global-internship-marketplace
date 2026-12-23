@@ -167,7 +167,7 @@ export default function Home() {
           ))}
           {filteredInternships.length === 0 && <div className="empty-state">No published internships are available yet. Approved opportunities from registered companies will appear here.</div>}
         </div>
-        <p className="sample-note">Only opportunities submitted by registered companies and approved under Findra&apos;s publishing rules will appear here.</p>
+        <p className="publishing-note">Only opportunities submitted by registered companies and approved under Findra&apos;s publishing rules will appear here.</p>
       </section>
 
       <section className="promotion-section" aria-labelledby="promotion-title">
@@ -188,7 +188,7 @@ export default function Home() {
             <div className="promotion-symbol">✳</div>
             <h3>Meet the companies</h3>
             <p>Approved company promotions can introduce teams, their work and the opportunities they offer.</p>
-            <span className="promotion-foot">SAMPLE PLACEMENT · NOT ACTIVE</span>
+            <span className="promotion-foot">PLACEMENT AVAILABLE AFTER APPROVAL</span>
           </article>
         </div>
       </section>
