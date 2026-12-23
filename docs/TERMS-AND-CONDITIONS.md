@@ -26,11 +26,11 @@ By creating an account, accessing a restricted feature or using the Platform aft
 
 ## 3. Eligibility and age
 
-You may use the Platform only if you can legally enter into the relevant agreement and satisfy the eligibility requirements displayed for the service.
+You may access or use the Platform only if you are at least eighteen (18) years old. This minimum age requirement applies to every person using any part of the Platform, including student features, company features, administrative functions, registration, browsing, applications, communications and other services.
 
-Where a service is available to a person under the age of majority, access will be subject to the safeguards, verifiable parental or guardian consent, restrictions and other requirements imposed by Applicable Law. The Operator may restrict particular features, data collection, communications or transactions for younger users. A parent or legal guardian may be required to assist with or approve use where legally required.
+Anyone under eighteen (18) years of age is not permitted to register for, access or use the Platform. Parental or guardian consent, supervision or approval does not create an exception to this minimum age requirement. A person acting on behalf of a Company or organisation, or seeking administrative access, must also be at least eighteen (18) years old.
 
-You must provide accurate age and eligibility information. Do not misstate your age or use another person's identity. The Operator may suspend access where eligibility cannot be verified or where continued access would create a legal or safety risk.
+You must provide accurate age and eligibility information and must not misstate your age or use another person's identity. The Operator may request proportionate age verification and may refuse, restrict or terminate access where a person is under eighteen (18), eligibility cannot be verified or continued access would create a legal or safety risk.
 
 ## 4. Account registration and security
 
@@ -236,7 +236,7 @@ By using the Platform after these Terms become effective, you confirm that you h
 
 1. **പരിചയവും അംഗീകാരവും:** പ്ലാറ്റ്‌ഫോം എന്താണ്, ആരാണ് നടത്തുന്നത്, Terms എപ്പോൾ ബാധകമാകുന്നു എന്നിവ പറയുന്നു. ഇത് സർക്കാർ/കോളേജ്/തൊഴിൽ ഉറപ്പ് നൽകുന്ന സ്ഥാപനം അല്ലെന്ന് വ്യക്തമാക്കുന്നു. ഉടമയുടെ യഥാർത്ഥ നിയമപരമായ പേര്, വിലാസം, ബന്ധപ്പെടാനുള്ള വിവരങ്ങൾ പിന്നീട് സ്ഥിരീകരിക്കണം.
 2. **നിർവചനങ്ങൾ:** Student, Company, Opportunity, Content തുടങ്ങിയ വാക്കുകൾക്ക് ഒരേ അർത്ഥം നൽകുന്നു. പിന്നീട് തർക്കമുണ്ടായാൽ ഓരോ വാക്കും എന്തിനെ സൂചിപ്പിക്കുന്നു എന്ന് വ്യക്തമാകും.
-3. **പ്രായവും യോഗ്യതയും:** എല്ലാ പ്രായക്കാർക്കും എല്ലാ ഫീച്ചറുകളും സ്വതന്ത്രമായി ഉപയോഗിക്കാമെന്ന് പറയുന്നില്ല. പ്രായപൂർത്തിയാകാത്തവർക്ക് ബാധകമായ നിയമപ്രകാരം രക്ഷിതാവിന്റെ സമ്മതം, അധിക സുരക്ഷ, ചില ഫീച്ചറുകളിലെ നിയന്ത്രണം എന്നിവ ആവശ്യമായേക്കാം. കൃത്യമായ പ്രായപരിധി നിയമപരിശോധനയ്ക്ക് ശേഷം തീരുമാനിക്കണം.
+3. **പ്രായവും യോഗ്യതയും:** പ്ലാറ്റ്‌ഫോം ഉപയോഗിക്കാൻ കുറഞ്ഞത് 18 വയസ്സ് പൂർത്തിയായിരിക്കണം. Student, Company, Admin ഉൾപ്പെടെ എല്ലാ വിഭാഗങ്ങൾക്കും, രജിസ്ട്രേഷൻ, ബ്രൗസിംഗ്, അപേക്ഷ, സന്ദേശവിനിമയം തുടങ്ങിയ എല്ലാ ഉപയോഗങ്ങൾക്കും ഈ പരിധി ബാധകമാണ്. 18 വയസ്സിന് താഴെയുള്ളവർക്ക് രക്ഷിതാവിന്റെ സമ്മതമോ മേൽനോട്ടമോ ഉണ്ടായാലും പ്ലാറ്റ്‌ഫോം ഉപയോഗിക്കാൻ അനുമതിയില്ല. കമ്പനിക്കുവേണ്ടി പ്രവർത്തിക്കുന്ന പ്രതിനിധിക്കും അഡ്മിൻ ആക്സസ് ഉള്ള വ്യക്തിക്കും 18 വയസ്സ് പൂർത്തിയായിരിക്കണം. പ്രായം തെറ്റായി രേഖപ്പെടുത്തുകയോ മറ്റൊരാളുടെ തിരിച്ചറിയൽ ഉപയോഗിക്കുകയോ ചെയ്യരുത്.
 4. **അക്കൗണ്ട്:** തെറ്റായ വിവരങ്ങൾ നൽകരുത്, മറ്റൊരാളായി നടിക്കരുത്, പാസ്‌വേഡും OTP-യും പങ്കിടരുത്. അക്കൗണ്ട് സുരക്ഷയും വിവരപരിശോധനയും എങ്ങനെ നടത്തുമെന്ന് പറയുന്നു.
 5. **വിദ്യാർത്ഥികളുടെ ഉത്തരവാദിത്വം:** പ്രൊഫൈൽ, പഠനവിവരങ്ങൾ, അപേക്ഷകൾ എന്നിവ സത്യസന്ധമായിരിക്കണം. അപേക്ഷിച്ചതുകൊണ്ട് ഇന്റേൺഷിപ്പ് ലഭിക്കുമെന്ന് ഉറപ്പില്ല.
 6. **കമ്പനികളുടെ ഉത്തരവാദിത്വം:** കമ്പനികൾ യഥാർത്ഥവും നിയമാനുസൃതവുമായ അവസരങ്ങൾ മാത്രം പോസ്റ്റ് ചെയ്യണം. വിദ്യാർത്ഥികളുടെ വിവരങ്ങൾ നിയമാനുസൃതമായ റിക്രൂട്ട്മെന്റ് ആവശ്യത്തിന് മാത്രമേ ഉപയോഗിക്കാവൂ.
@@ -268,7 +268,7 @@ By using the Platform after these Terms become effective, you confirm that you h
 - Have an adult Project Owner and qualified legal professional review the complete Terms.
 - Research and assess applicable Indian requirements, including data protection, information technology, consumer protection, contract, payment and child-safety requirements.
 - Assess foreign laws only where the Platform's users, establishment, targeting or data processing bring the service within their scope.
-- Finalise age eligibility and parental/guardian-consent flow before accepting minors.
+- Enforce the minimum age of 18 across all Platform access and registration flows; do not create a parental/guardian-consent exception for anyone under 18.
 - Align these Terms with the actual Privacy Policy, Student Policy, Company Policy, Posting Rules, Subscription & Payment Policy, Refund Policy, Data Retention Policy and AI disclosure.
 - Confirm the real support and grievance contact details.
 - Confirm subscription pricing, renewal, cancellation, taxes and refunds before enabling paid features.
