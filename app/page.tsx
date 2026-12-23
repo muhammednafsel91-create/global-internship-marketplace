@@ -230,7 +230,7 @@ export default function Home() {
       <footer className="site-footer">
         <a className="brand footer-brand" href="#"><FindraMark compact /><span>Findra</span></a>
         <span>Opportunity is out there. Go meet it.</span>
-        <a href={`${BASE_PATH}/company/`}>Company access</a><span>© 2026 Findra</span>
+        <a href={`${BASE_PATH}/company/`}>Company access</a><a href={`${BASE_PATH}/terms/`}>Terms &amp; Conditions</a><span>© 2026 Findra</span>
       </footer>
     </main>
   );
