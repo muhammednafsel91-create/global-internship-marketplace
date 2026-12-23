@@ -116,7 +116,6 @@
 
 
 /* Findra portal refinement — clearer hierarchy and system colour preference. */
-:root { color-scheme: light; }
 .sectionHeadingRow { display:flex; align-items:center; justify-content:space-between; gap:12px; margin-bottom:14px; }
 .sectionHeadingRow .cardTitle { margin:7px 0 0; }
 .applicationList { display:grid; }
@@ -158,7 +157,6 @@
   .moduleCard p { min-height:0; }
 }
 @media(prefers-color-scheme:dark) {
-  :root { color-scheme:dark; }
   .applicationItem,.healthList > div { border-color:#263247; }
   .applicationMark { background:#2b3545; color:#e7d5b4; }
   .profileScore span,.profileChecklist b,.healthList small,.healthList b,.moduleCard p { color:#a8b2c1; }
