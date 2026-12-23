@@ -43,7 +43,7 @@ export default function AdminPortal() {
           <div><div className={styles.eyebrow}>COMPANY TRUST & SAFETY</div><h2 className={styles.cardTitle}>Company verification queue</h2></div>
           <span className={styles.pill}>No live records</span>
         </div>
-        <p className={styles.muted}>Real company applications will appear here after submission. Review the organisation's business identity and authorised representative before making a decision.</p>
+        <p className={styles.muted}>Real company applications will appear here after submission. Review the organisation&apos;s business identity and authorised representative before making a decision.</p>
         <div className={styles.listRow}>
           <div className={styles.rowMain}>
             <div className={styles.rowTitle}>No verification requests available</div>
@@ -62,7 +62,7 @@ export default function AdminPortal() {
       <div className={styles.grid2} style={{ marginTop: 16 }}>
         <section className={styles.card} id="internships">
           <div className={styles.sectionHeadingRow}><div><div className={styles.eyebrow}>CONTENT MODERATION</div><h2 className={styles.cardTitle}>Internship & interview approvals</h2></div><span className={styles.pill}>No live records</span></div>
-          <div className={styles.listRow}><div className={styles.rowMain}><div className={styles.rowTitle}>No opportunities awaiting review</div><div className={styles.rowMeta}>Unverified companies' internship and interview opportunities must receive Admin approval before publication. Verified companies follow the automatic approval rule.</div></div><span className={styles.pill}>Empty queue</span></div>
+          <div className={styles.listRow}><div className={styles.rowMain}><div className={styles.rowTitle}>No opportunities awaiting review</div><div className={styles.rowMeta}>Unverified companies&apos; internship and interview opportunities must receive Admin approval before publication. Verified companies follow the automatic approval rule.</div></div><span className={styles.pill}>Empty queue</span></div>
         </section>
         <section className={styles.card} id="security">
           <div className={styles.eyebrow}>SYSTEM READINESS</div>
