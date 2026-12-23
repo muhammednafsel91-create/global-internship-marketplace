@@ -1,11 +1,13 @@
-name: Prototype checks
+name: Main branch quality checks
 
 on:
   push:
     branches:
+      - main
       - foundation/frontend-prototype
   pull_request:
     branches:
+      - main
       - foundation/frontend-prototype
 
 permissions:
