@@ -4,52 +4,26 @@ import { useMemo, useState } from "react";
 
 const BASE_PATH = "/global-internship-marketplace";
 
-const internships = [
-  {
-    company: "Northstar Labs",
-    initials: "N",
-    tone: "blue",
-    role: "Frontend Developer Intern",
-    type: "Remote",
-    location: "India · Remote",
-    duration: "3 months",
-    stipend: "₹15,000 / month",
-    category: "Technology",
-    tags: ["React", "TypeScript", "UI Design"]
-  },
-  {
-    company: "Greenfield Impact",
-    initials: "G",
-    tone: "green",
-    role: "Business Development Intern",
-    type: "Hybrid",
-    location: "Bengaluru, India",
-    duration: "6 months",
-    stipend: "Paid",
-    category: "Business",
-    tags: ["Research", "Communication", "Excel"]
-  },
-  {
-    company: "Pixel & Form",
-    initials: "P",
-    tone: "purple",
-    role: "UI/UX Design Intern",
-    type: "On-site",
-    location: "Kochi, India",
-    duration: "2 months",
-    stipend: "₹10,000 / month",
-    category: "Design",
-    tags: ["Figma", "Prototyping", "Visual Design"]
-  }
-];
+const internships: Array<{
+  company: string;
+  initials: string;
+  tone: string;
+  role: string;
+  type: string;
+  location: string;
+  duration: string;
+  stipend: string;
+  category: string;
+  tags: string[];
+}> = [];
 
 const categories = [
-  { icon: "⌘", name: "Technology", count: "1,240 opportunities" },
-  { icon: "▤", name: "Business", count: "860 opportunities" },
-  { icon: "✳", name: "Design", count: "420 opportunities" },
-  { icon: "⌁", name: "Marketing", count: "680 opportunities" },
-  { icon: "＋", name: "Engineering", count: "510 opportunities" },
-  { icon: "◎", name: "Research", count: "290 opportunities" }
+  { icon: "⌘", name: "Technology", count: "Explore opportunities" },
+  { icon: "▤", name: "Business", count: "Explore opportunities" },
+  { icon: "✳", name: "Design", count: "Explore opportunities" },
+  { icon: "⌁", name: "Marketing", count: "Explore opportunities" },
+  { icon: "＋", name: "Engineering", count: "Explore opportunities" },
+  { icon: "◎", name: "Research", count: "Explore opportunities" }
 ];
 
 function FindraMark({ compact = false }: { compact?: boolean }) {
@@ -143,7 +117,7 @@ export default function Home() {
             <div className="avatar-stack" aria-hidden="true"><span>A</span><span>M</span><span>J</span><span>+</span></div>
             <span>Built for the next generation of talent</span>
             <span className="meta-divider">·</span>
-            <span className="meta-highlight">India first. Worldwide next.</span>
+            <span className="meta-highlight">Opportunities for emerging talent</span>
           </div>
         </div>
         <div className="hero-visual" aria-label="Illustrative preview of internship opportunities"><div className="hero-visual-orbit"></div><div className="visual-caption">YOUR NEXT CHAPTER</div><div className="visual-main-card"><span className="visual-card-kicker">OPPORTUNITY AWAITS</span><strong>Make your<br/>next move.</strong><span className="visual-card-line"></span><small>Discover · Learn · Grow</small></div><div className="visual-float visual-float-top"><span>✦</span><div><b>Skills in motion</b><small>Build real experience</small></div></div><div className="visual-float visual-float-bottom"><span>↗</span><div><b>Find your direction</b><small>Explore new possibilities</small></div></div></div>
@@ -176,7 +150,7 @@ export default function Home() {
       <section className="section featured-section" id="featured">
         <div className="section-heading featured-heading">
           <div><div className="eyebrow dark-eyebrow">A GOOD PLACE TO START</div><h2>Opportunities worth<br /><span>looking into.</span></h2></div>
-          <span className="demo-label">DEMO LISTINGS · SAMPLE DATA</span>
+          
         </div>
         <div className="internship-list">
           {filteredInternships.map((item) => (
@@ -191,9 +165,9 @@ export default function Home() {
               <a className="card-arrow" href="#student-portal" aria-label={`View ${item.role}`}>↗</a>
             </article>
           ))}
-          {filteredInternships.length === 0 && <div className="empty-state">No sample roles match that search. Try another keyword or work type.</div>}
+          {filteredInternships.length === 0 && <div className="empty-state">No published internships are available yet. Approved opportunities from registered companies will appear here.</div>}
         </div>
-        <p className="sample-note">These are illustrative sample listings for the prototype, not live vacancies.</p>
+        <p className="sample-note">Only opportunities submitted by registered companies and cleared under Findra's approval rules will be published here.</p>
       </section>
 
       <section className="promotion-section" aria-labelledby="promotion-title">
@@ -256,7 +230,7 @@ export default function Home() {
       <footer className="site-footer">
         <a className="brand footer-brand" href="#"><FindraMark compact /><span>Findra</span></a>
         <span>Opportunity is out there. Go meet it.</span>
-        <a href={`${BASE_PATH}/company/`}>Company access</a><span>© 2026 Findra · Prototype concept</span>
+        <a href={`${BASE_PATH}/company/`}>Company access</a><span>© 2026 Findra</span>
       </footer>
     </main>
   );
