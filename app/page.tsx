@@ -120,7 +120,7 @@ export default function Home() {
             <span className="meta-highlight">Opportunities for emerging talent</span>
           </div>
         </div>
-        <div className="hero-visual" aria-label="Illustrative preview of internship opportunities"><div className="hero-visual-orbit"></div><div className="visual-caption">YOUR NEXT CHAPTER</div><div className="visual-main-card"><span className="visual-card-kicker">OPPORTUNITY AWAITS</span><strong>Make your<br/>next move.</strong><span className="visual-card-line"></span><small>Discover · Learn · Grow</small></div><div className="visual-float visual-float-top"><span>✦</span><div><b>Skills in motion</b><small>Build real experience</small></div></div><div className="visual-float visual-float-bottom"><span>↗</span><div><b>Find your direction</b><small>Explore new possibilities</small></div></div></div>
+        <div className="hero-visual" aria-label="Findra opportunity visual"><div className="hero-visual-orbit"></div><div className="visual-caption">YOUR NEXT CHAPTER</div><div className="visual-main-card"><span className="visual-card-kicker">OPPORTUNITY AWAITS</span><strong>Make your<br/>next move.</strong><span className="visual-card-line"></span><small>Discover · Learn · Grow</small></div><div className="visual-float visual-float-top"><span>✦</span><div><b>Skills in motion</b><small>Build real experience</small></div></div><div className="visual-float visual-float-bottom"><span>↗</span><div><b>Find your direction</b><small>Explore new possibilities</small></div></div></div>
         <div className="hero-bottom-line"><span>OPPORTUNITY DOESN’T WAIT.</span><span>MAKE YOUR MOVE ↗</span></div>
       </section>
 
@@ -167,7 +167,7 @@ export default function Home() {
           ))}
           {filteredInternships.length === 0 && <div className="empty-state">No published internships are available yet. Approved opportunities from registered companies will appear here.</div>}
         </div>
-        <p className="sample-note">Only opportunities submitted by registered companies and cleared under Findra&apos;s approval rules will be published here.</p>
+        <p className="sample-note">Only opportunities submitted by registered companies and approved under Findra&apos;s publishing rules will appear here.</p>
       </section>
 
       <section className="promotion-section" aria-labelledby="promotion-title">
@@ -181,7 +181,7 @@ export default function Home() {
             <div className="promotion-symbol">↗</div>
             <h3>Featured opportunities</h3>
             <p>Approved internship promotions can appear here to help students discover relevant roles.</p>
-            <span className="promotion-foot">SAMPLE PLACEMENT · NOT ACTIVE</span>
+            <span className="promotion-foot">PLACEMENT AVAILABLE AFTER APPROVAL</span>
           </article>
           <article className="promotion-card promotion-company">
             <span className="promotion-label">COMPANY SPOTLIGHT</span>
