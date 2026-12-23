@@ -1,4 +1,3 @@
-import Link from "next/link";
 import PortalShell from "../components/portal-shell";
 import styles from "../components/portal-shell.module.css";
 
@@ -26,7 +25,7 @@ export default function CompanyPortal() {
       </div>
 
       <div className={styles.notice}>
-        This workspace is designed for your organisation's real profile, vacancies and candidate activity. No sample company identity or fabricated recruitment records are displayed.
+        This workspace is designed for your organisation&apos;s real profile, vacancies and candidate activity. No sample company identity or fabricated recruitment records are displayed.
       </div>
 
       <section className={styles.card} id="verification" style={{ marginBottom: 18 }}>
@@ -58,7 +57,7 @@ export default function CompanyPortal() {
         <section className={styles.card} id="internships">
           <h2 className={styles.cardTitle}>Internship listings</h2>
           <p className={styles.muted}>Create and manage internship opportunities from your verified company account.</p>
-          <div className={styles.listRow}><div className={styles.rowMain}><div className={styles.rowTitle}>No internships created</div><div className={styles.rowMeta}>Verified companies can use the standard publishing flow. Unverified companies' submissions require Admin approval before publication.</div></div><span className={styles.pillAmber}>Not available yet</span></div>
+          <div className={styles.listRow}><div className={styles.rowMain}><div className={styles.rowTitle}>No internships created</div><div className={styles.rowMeta}>Verified companies can use the standard publishing flow. Unverified companies&apos; submissions require Admin approval before publication.</div></div><span className={styles.pillAmber}>Not available yet</span></div>
         </section>
         <section className={styles.card} id="applications">
           <h2 className={styles.cardTitle}>Candidate applications</h2>
