@@ -24,7 +24,7 @@ The application interface is being prepared for connection to its production ser
 - Notifications, billing, subscriptions and payment processing
 - Audit logs, security monitoring, backups and AI integrations
 
-Until these services are connected, the interface does not store or process live account, company, application, payment or document data. No sample companies, student identities or internship records are used as real listings.
+Until these services are connected, the interface does not store or process live account, company, application, payment or document data. Public listings and portal records will remain empty until approved live records are connected.
 
 ## Development
 
