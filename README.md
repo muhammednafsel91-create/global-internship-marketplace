@@ -1,14 +1,30 @@
-# Global Internship Marketplace
+# Findra — Internship Marketplace
 
-A client-owned internship marketplace project. The first development phase is a presentation-ready frontend prototype.
+Findra is a platform designed to connect students with internship opportunities and help organisations manage recruitment.
 
-## Current phase
+## Main application
 
-- Next.js App Router + TypeScript
-- Responsive public landing page
-- Sample internship cards with client-side keyword search and work-type filtering
-- No real authentication, database, payments, email delivery, file uploads, or AI integrations
-- All internship listings shown in the prototype are illustrative sample data
+The main application is built with Next.js App Router, React and TypeScript. It includes:
+
+- A public internship discovery experience with keyword and work-type filtering
+- Student workspace for profile, applications and opportunity activity
+- Company workspace for organisation verification and recruitment management
+- Admin command centre for verification, moderation and platform oversight
+- Responsive layouts for desktop, tablet and mobile devices
+
+## Platform services
+
+The application interface is being prepared for connection to its production services. The following capabilities require the approved backend and service integrations before they can process live information:
+
+- Account registration, sign-in, sessions and role-based access
+- Database-backed student, company, internship and application records
+- Company verification submissions and Admin decisions
+- Internship and interview publishing workflows
+- Secure resume and company-document storage
+- Notifications, billing, subscriptions and payment processing
+- Audit logs, security monitoring, backups and AI integrations
+
+Until these services are connected, the interface does not store or process live account, company, application, payment or document data. No sample companies, student identities or internship records are used as real listings.
 
 ## Development
 
@@ -21,12 +37,6 @@ npm run dev
 
 Open http://localhost:3000.
 
-## Project safety
+## Publishing
 
-This prototype must not collect real student/company personal information or process real payments. Production authentication, authorization, privacy controls, secure file storage, audit logging, and payment integration will be designed and implemented in later approved phases.
-
-## Branching
-
-Active prototype work: `foundation/frontend-prototype`
-
-The `main` branch is kept separate from ongoing development.
+The primary development branch is `main`. Production service connections and deployment settings must be completed and verified before the platform is opened for live users.
