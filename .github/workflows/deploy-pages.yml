@@ -1,10 +1,7 @@
 name: Deploy prototype to GitHub Pages
 
 on:
-  # One requested preview refresh; future publishing remains manual.
-  push:
-    branches:
-      - foundation/frontend-prototype
+  # Publishing is paused during development. Run manually only when explicitly approved.
   workflow_dispatch:
 
 permissions:
