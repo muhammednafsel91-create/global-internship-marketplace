@@ -1,11 +1,78 @@
 import PortalShell from "../components/portal-shell";
 import styles from "../components/portal-shell.module.css";
-const links=[{label:"Overview",href:"/company",active:true},{label:"My internships",href:"#internships"},{label:"Applications",href:"#applications"},{label:"Interviews",href:"#interviews"},{label:"Company profile",href:"#profile"},{label:"Team access",href:"#team",disabled:true},{label:"Notifications",href:"#notifications",disabled:true}];
-export default function CompanyPortal(){return <PortalShell role="Company" title="Overview" links={links}>
-  <div className={styles.heading}><div><div className={styles.eyebrow}>HIRING WORKSPACE</div><h1 className={styles.title}>Good morning, Northstar.</h1><p className={styles.subtitle}>Manage opportunities, review candidates and keep your hiring organised.</p></div><button className={styles.button+" "+styles.buttonLime} type="button" disabled aria-disabled="true" title="Available after secure company accounts and backend workflows are implemented">＋ Create internship · Coming soon</button></div>
-  <div className={styles.notice}>Prototype only. Company identity, candidate records and vacancy figures below are fictional. New internship listings will require Admin approval before appearing publicly.</div>
-  <div className={styles.grid4}><div className={styles.card}><div className={styles.statLabel}>Active internships</div><div className={styles.statValue}>04</div><div className={styles.statHint}>2 awaiting review</div></div><div className={styles.card}><div className={styles.statLabel}>Applications</div><div className={styles.statValue}>126</div><div className={styles.statHint}>Across your listings</div></div><div className={styles.card}><div className={styles.statLabel}>Shortlisted</div><div className={styles.statValue}>18</div><div className={styles.statHint}>Ready for next steps</div></div><div className={styles.card}><div className={styles.statLabel}>Interviews</div><div className={styles.statValue}>07</div><div className={styles.statHint}>Scheduled / to confirm</div></div></div>
-  <div className={styles.grid2}><section className={styles.card} id="internships"><h2 className={styles.cardTitle}>Your internship listings</h2><div className={styles.list}>{[{name:"Frontend Developer Intern",meta:"Remote · 3 months · 12 vacancies",status:"Published"},{name:"Product Design Intern",meta:"Hybrid · 4 months · 4 vacancies",status:"Under review"},{name:"Data Analyst Intern",meta:"On-site · 6 months · 2 vacancies",status:"Draft"}].map(x=><div className={styles.listRow} key={x.name}><div className={styles.rowMain}><div className={styles.rowTitle}>{x.name}</div><div className={styles.rowMeta}>{x.meta}</div></div><span className={x.status==="Under review"?styles.pillBlue:styles.pill}>{x.status}</span></div>)}</div></section>
-  <section className={styles.card} id="applications"><h2 className={styles.cardTitle}>Recent applications</h2><div className={styles.list}>{[{name:"Jordan Lee",role:"Frontend Developer Intern",status:"New"},{name:"Samira Khan",role:"Product Design Intern",status:"Reviewing"},{name:"Ravi Menon",role:"Frontend Developer Intern",status:"Shortlisted"}].map(x=><div className={styles.listRow} key={x.name}><div className={styles.rowMain}><div className={styles.rowTitle}>{x.name}</div><div className={styles.rowMeta}>{x.role}</div></div><span className={styles.pill}>{x.status}</span></div>)}</div><p className={styles.muted}>Candidate details and resumes will only be accessible for applications to your own listings.</p></section></div>
-  <section className={styles.card} style={{marginTop:16}} id="interviews"><h2 className={styles.cardTitle}>Hiring workflow</h2><div className={styles.quickGrid}><div className={styles.quick}><strong>Review applications</strong><span>Compare candidate profiles and resumes.</span></div><div className={styles.quick}><strong>Invite to interview</strong><span>Share date, time, mode and instructions.</span></div><div className={styles.quick}><strong>Manage vacancies</strong><span>Update selection and available positions.</span></div></div></section>
-</PortalShell>}
+
+const links = [
+  { label: "Overview", href: "/company", active: true },
+  { label: "My internships", href: "#internships" },
+  { label: "Applications", href: "#applications" },
+  { label: "Interviews", href: "#interviews" },
+  { label: "Company verification", href: "#verification" },
+  { label: "Company profile", href: "#profile" },
+  { label: "Team access", href: "#team", disabled: true },
+  { label: "Notifications", href: "#notifications", disabled: true }
+];
+
+export default function CompanyPortal() {
+  return (
+    <PortalShell role="Company" title="Overview" links={links}>
+      <div className={styles.heading}>
+        <div>
+          <div className={styles.eyebrow}>HIRING WORKSPACE</div>
+          <h1 className={styles.title}>Good morning, Northstar.</h1>
+          <p className={styles.subtitle}>Manage your organisation profile and prepare your hiring workspace.</p>
+        </div>
+        <button className={styles.button + " " + styles.buttonLime} type="button" disabled aria-disabled="true" title="Company verification and secure backend are required first">＋ Create internship · Locked</button>
+      </div>
+
+      <div className={styles.notice}>
+        Demo workspace only. The company and all figures shown here are fictional. Company verification and internship publishing are not connected to a live service.
+      </div>
+
+      <section className={styles.card} id="verification" style={{ marginBottom: 18 }}>
+        <div className={styles.sectionHeadingRow}>
+          <div>
+            <div className={styles.eyebrow}>ORGANISATION TRUST STATUS</div>
+            <h2 className={styles.cardTitle}>Company verification</h2>
+          </div>
+          <span className={styles.pillAmber}>Not verified</span>
+        </div>
+        <p className={styles.subtitle}>Northstar Labs has not completed the platform verification process in this demo.</p>
+        <div className={styles.healthList} style={{ marginTop: 12 }}>
+          <div><span className={styles.healthDotPending} /><span><strong>Business identity review</strong><small>Company registration details need to be checked.</small></span><b>Pending</b></div>
+          <div><span className={styles.healthDotPending} /><span><strong>Authorised representative</strong><small>Representative details need confirmation.</small></span><b>Pending</b></div>
+          <div><span className={styles.healthDotPending} /><span><strong>Verification decision</strong><small>Admin review has not been completed.</small></span><b>Pending</b></div>
+        </div>
+        <p className={styles.muted}>Until verification is approved, the company cannot publish internships or display a verified badge. Actual document submission and review will be added with the secure backend.</p>
+      </section>
+
+      <div className={styles.grid4}>
+        <div className={styles.card}><div className={styles.statLabel}>Internship listings</div><div className={styles.statValue}>00</div><div className={styles.statHint}>Publishing unavailable</div></div>
+        <div className={styles.card}><div className={styles.statLabel}>Applications</div><div className={styles.statValue}>00</div><div className={styles.statHint}>No live applications</div></div>
+        <div className={styles.card}><div className={styles.statLabel}>Shortlisted</div><div className={styles.statValue}>00</div><div className={styles.statHint}>No candidate activity</div></div>
+        <div className={styles.card}><div className={styles.statLabel}>Interviews</div><div className={styles.statValue}>00</div><div className={styles.statHint}>No interviews scheduled</div></div>
+      </div>
+
+      <div className={styles.grid2}>
+        <section className={styles.card} id="internships">
+          <h2 className={styles.cardTitle}>Internship listings</h2>
+          <p className={styles.muted}>Your listings will appear here after company verification and once the internship management service is connected.</p>
+          <div className={styles.listRow}><div className={styles.rowMain}><div className={styles.rowTitle}>No published internships</div><div className={styles.rowMeta}>Complete company verification to unlock publishing.</div></div><span className={styles.pillAmber}>Locked</span></div>
+        </section>
+        <section className={styles.card} id="applications">
+          <h2 className={styles.cardTitle}>Applications</h2>
+          <p className={styles.muted}>Applications will be available here when approved internships receive student applications.</p>
+          <div className={styles.listRow}><div className={styles.rowMain}><div className={styles.rowTitle}>No applications yet</div><div className={styles.rowMeta}>Candidate information is not stored in this prototype.</div></div><span className={styles.pill}>Empty</span></div>
+        </section>
+      </div>
+
+      <section className={styles.card} style={{ marginTop: 16 }} id="interviews">
+        <h2 className={styles.cardTitle}>Next steps</h2>
+        <div className={styles.quickGrid}>
+          <div className={styles.quick}><strong>1. Complete company profile</strong><span>Provide organisation information through the future secure portal.</span></div>
+          <div className={styles.quick}><strong>2. Submit verification</strong><span>Send required business evidence for Admin review.</span></div>
+          <div className={styles.quick}><strong>3. Publish internships</strong><span>Available after company verification and listing approval.</span></div>
+        </div>
+      </section>
+    </PortalShell>
+  );
+}
